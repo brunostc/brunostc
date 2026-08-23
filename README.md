@@ -16,9 +16,6 @@
    <a href="https://www.linkedin.com/in/bruno-stacheski/" target="_blank">Linkedin</a>
  </li>
  <li>
-   <a href="https://www.instagram.com/brunostc" target="_blank">Instagram</a>
- </li>
- <li>
   <a href="mailto:stacheskibruno@gmail.com" target="_blank">E-mail</a>
  </li>
 </ul>
