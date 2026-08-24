@@ -10,6 +10,9 @@
 
 <ul>
  <li>
+   <a href="https://brunostacheski.com/" target="_blank">My Website</a>
+ </li>
+ <li>
    <a href="https://github.com/brunostc" target="_blank">GitHub</a>
  </li>
  <li>
